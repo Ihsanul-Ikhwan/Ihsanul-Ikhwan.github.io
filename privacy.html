@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Ihsanul Ikhwan Sawir</title>
+<meta name="description" content="How the personal automation app used by Ihsanul Ikhwan Sawir handles Google account data.">
+<style>
+:root{--bg:#fbfaf7;--ink:#17161a;--muted:#6d6a63;--line:#e4e1da;--accent:#0f5132;
+--serif:'Iowan Old Style',Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;--mono:ui-monospace,Menlo,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#111110;--ink:#edebe4;--muted:#9b978e;--line:#2b2a27;--accent:#84c8a2}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.7;font-size:16.5px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;padding:0 24px}
+.bar{border-bottom:1px solid var(--line);font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
+.bar .wrap{display:flex;justify-content:space-between;padding:14px 24px;color:var(--muted)}
+a{color:var(--accent);text-decoration:none;border-bottom:1px solid transparent}a:hover{border-bottom-color:currentColor}
+h1{font-family:var(--serif);font-size:2.2rem;letter-spacing:-0.02em;margin:44px 0 6px}
+h2{font-family:var(--serif);font-size:1.15rem;margin:30px 0 8px}
+p,li{margin-bottom:12px}
+ul{padding-left:22px}
+.updated{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:26px}
+footer{border-top:1px solid var(--line);margin-top:44px;padding:20px 0 50px;font-size:.82rem;color:var(--muted)}
+code{font-family:var(--mono);font-size:.86em}
+</style></head><body>
+<div class="bar"><div class="wrap"><span>Privacy policy</span><a href="/">← ihsanul-ikhwan.github.io</a></div></div>
+<div class="wrap">
+<h1>Privacy Policy</h1>
+<div class="updated">Last updated: 3 December 2026</div>
+
+<p>This policy covers a personal automation application ("the app") operated by Ihsanul Ikhwan Sawir
+(contact: <a href="mailto:ihsanadun@gmail.com">ihsanadun@gmail.com</a>). The app is a private tool. It is
+not offered to the public, has no other users, and does not create accounts.</p>
+
+<h2>What the app accesses</h2>
+<p>With the account owner's explicit consent through Google OAuth, the app may access:</p>
+<ul>
+  <li><strong>Gmail</strong>: read message metadata and content, send and reply to email, manage labels.</li>
+  <li><strong>Google Drive</strong>: list, read, upload, and share files belonging to the account owner.</li>
+  <li><strong>Google Docs and Sheets</strong>: read, create, and edit documents and spreadsheets.</li>
+  <li><strong>Google Calendar</strong>: read and create events.</li>
+</ul>
+<p>Access is limited to the single Google account that authorizes the app. The app does not attempt to
+access any other user's data.</p>
+
+<h2>How data is used</h2>
+<p>Data is used only to perform tasks the account owner requests, for example summarizing email,
+drafting replies, creating documents, or checking a calendar. The app does not sell data, does not use
+it for advertising, and does not build profiles for third parties.</p>
+
+<h2>Where data is stored</h2>
+<p>OAuth credentials (access and refresh tokens) are stored locally on the account owner's own computer in
+the file <code>google_token.json</code>. Email and file content is processed transiently on that computer.
+When a task requires a language model, the minimum text needed for that task may be sent to the model
+provider configured by the owner (currently DeepSeek, a paid API). Content is not retained by the app
+beyond the task, and no data is stored on servers operated by the app, because it operates no servers.</p>
+
+<h2>Third-party sharing</h2>
+<p>The app shares data with Google (as the data source) and with the configured model provider, solely to
+execute the requested task. No other third parties receive data.</p>
+
+<h2>Data retention and deletion</h2>
+<p>Locally stored tokens remain until the owner deletes them. The owner can revoke access at any time at
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, which immediately
+invalidates the stored tokens. Deleting <code>google_token.json</code> removes the credentials from the
+computer.</p>
+
+<h2>Security</h2>
+<p>Tokens are kept only on the owner's machine. The app requests the narrowest scopes it needs to do a task.
+Access is protected by the owner's Google account security, including two-factor authentication.</p>
+
+<h2>Children</h2>
+<p>The app is not directed to anyone under 18 and has no users other than its owner.</p>
+
+<h2>Changes</h2>
+<p>Any change to this policy will be published on this page with an updated date.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:ihsanadun@gmail.com">ihsanadun@gmail.com</a>.</p>
+</div>
+<footer><div class="wrap">© 2026 Ihsanul Ikhwan Sawir · <a href="/">Portfolio</a> · <a href="/samples/">Writing samples</a></div></footer>
+</body></html>
